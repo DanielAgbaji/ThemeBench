@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:05.000
+<v Interviewer>Which parts of your work involve meter data, leak investigation, customer notifications?
+
+2
+00:00:05.000 --> 00:00:20.000
+<v CUS-01>I supervise customer service and billing, so notifications and complaints.
+
+3
+00:00:21.000 --> 00:00:30.000
+<v Interviewer>What risks do you see in using generative AI to draft customer notifications?
+
+4
+00:00:31.000 --> 00:00:50.000
+<v CUS-01>Tone and accuracy. If the message is wrong we are liable and the commission would hear about it. Someone must review every message, always.
+
+5
+00:00:51.000 --> 00:00:55.000
+<v CUS-01>Minutes per case would be fine, maybe two minutes.

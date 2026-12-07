@@ -1,0 +1,12 @@
+Interviewer: Briefly, what is your current role, and how many years have you worked in it?
+OPS-01: I run the meter shop and field service, about twelve years.
+Interviewer: In general terms, how are possible leaks currently detected and communicated in settings you know?
+OPS-01: Right now we see high usage on the billing run, so it can be thirty days before anyone calls the customer. We use the AMI portal but nobody watches it daily.
+Interviewer: Compared with how leaks are detected today, what value, if any, would this prototype add?
+OPS-01: It would be faster. If the flag comes up after three nights we save staff time chasing it and the customer gets told sooner, so less water loss.
+Interviewer: Which of the three outputs would be most useful, and which least?
+OPS-01: The flag is the most useful. The draft message I would not use as is, the tone is too alarming.
+Interviewer: How far would you trust the anomaly flags enough to act on them?
+OPS-01: I would trust it once I see the readings behind it and a baseline comparison. It said the leak started Tuesday but the chart doesn't show that, so that statement I could not verify.
+Interviewer: What would an organization of this size need to have in place to run this as a governed internal pilot?
+OPS-01: Somebody has to own it, probably the operations manager, and IT has to say where it is hosted. We don't have a data scientist so the vendor would have to support it, and the cost has to fit the budget.

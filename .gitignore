@@ -1,0 +1,19 @@
+# Project data and anything derived from transcripts never belongs in the repository
+*.tbdb
+*.tbdb.bak*
+*.xlsx
+deidentified/
+samples/walkthrough/deidentified/
+**/IRB-*_Key/
+mapping_*.csv
+!mapping_example.csv
+status_*/
+logs/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
